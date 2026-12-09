@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS — My Personal AI Chief of Staff",
+  "description": "An integrated personal AI Chief of Staff dashboard for an MBA student at DMS, IIT Delhi with a computer science background, uniting career intelligence, academics, productivity, news, skills, and research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

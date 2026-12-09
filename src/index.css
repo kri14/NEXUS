@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+    --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    --nexus-ivory: #F7F5EF;
+    --nexus-paper: #FCFBF7;
+    --nexus-sage-bg: #E8EDE3;
+    --nexus-sage: #71866C;
+    --nexus-sage-dark: #5A6D55;
+    --nexus-lavender: #C9C1D9;
+    --nexus-peach: #EBCDBB;
+    --nexus-charcoal: #343630;
+    --nexus-muted: #686B61;
+    --nexus-border: #E6E3DA;
+  }
+
+  html {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--nexus-charcoal);
+    background-color: var(--nexus-ivory);
+  }
+
+  h1, h2, .font-serif-display {
+    font-family: var(--font-display);
+  }
+
+  h3, h4, .font-ui {
+    font-family: var(--font-body);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+/* Soft watercolour paper blend for illustrations */
+.botanical-blend {
+  mix-blend-mode: multiply;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
